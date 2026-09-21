@@ -11,12 +11,11 @@ dependencies:
   - tqdm
   - matplotlib
   - seaborn
-  - lifelines
   - pip
   - ipython
   - pygraphviz
   - plotly
   - ipykernel
-  - gseapy
   - pip:
     - pybiomart
+    - dansy
