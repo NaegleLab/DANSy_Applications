@@ -16,7 +16,7 @@ For this work, create a local copy of this repository by copying the following i
 
 Then create a virtual environment with all the dependencies of this repo using:
 
-    conda create env -f dansy_apps.yml
+    conda env create -f dansy_apps.yml
 
 Activate the environment using `conda activate dansy_apps` for specific scripts or select the dansy_apps kernel for Jupyter notebooks.
 
